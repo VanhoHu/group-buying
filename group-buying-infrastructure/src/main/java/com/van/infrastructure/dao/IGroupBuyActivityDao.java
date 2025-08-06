@@ -14,4 +14,6 @@ public interface IGroupBuyActivityDao {
 
     List<GroupBuyActivityPO> queryGroupBuyActivityList();
 
+    GroupBuyActivityPO queryValidActivity(GroupBuyActivityPO groupBuyActivityReq);
+
 }

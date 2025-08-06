@@ -13,4 +13,6 @@ public interface IGroupBuyDiscountDao {
 
     List<GroupBuyDiscountPO> queryGroupBuyDiscountList();
 
+    GroupBuyDiscountPO queryDiscountInfoByDiscountId(String discountId);
+
 }

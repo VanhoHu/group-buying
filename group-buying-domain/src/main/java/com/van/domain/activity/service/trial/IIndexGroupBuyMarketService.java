@@ -1,0 +1,11 @@
+package com.van.domain.activity.service.trial;
+
+import com.van.domain.activity.model.entity.MarketProductEntity;
+import com.van.domain.activity.model.entity.TrialBalanceEntity;
+
+//首页营销服务接口
+public interface IIndexGroupBuyMarketService {
+
+    TrialBalanceEntity indexMarketTrial(MarketProductEntity marketProductEntity) throws Exception;
+
+}

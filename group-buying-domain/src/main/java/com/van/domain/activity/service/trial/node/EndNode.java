@@ -3,6 +3,7 @@ package com.van.domain.activity.service.trial.node;
 import com.alibaba.fastjson.JSON;
 import com.van.domain.activity.model.entity.MarketProductEntity;
 import com.van.domain.activity.model.entity.TrialBalanceEntity;
+import com.van.domain.activity.model.valobj.DiscountTypeEnum;
 import com.van.domain.activity.model.valobj.GroupBuyActivityDiscountVO;
 import com.van.domain.activity.model.valobj.SkuVO;
 import com.van.domain.activity.service.trial.AbstractGroupBuyMarketSupport;
@@ -28,12 +29,12 @@ public class EndNode extends AbstractGroupBuyMarketSupport<MarketProductEntity, 
         GroupBuyActivityDiscountVO groupBuyActivityDiscountVO = dynamicContext.getGroupBuyActivityDiscountVO();
         SkuVO skuVO = dynamicContext.getSkuVO();
 
-        // 返回空结果
+        // 返回结果
         return TrialBalanceEntity.builder()
                 .goodsId(skuVO.getGoodsId())
                 .goodsName(skuVO.getGoodsName())
                 .originalPrice(skuVO.getOriginalPrice())
-                .deductionPrice(new BigDecimal("0.00"))
+                .deductionPrice(dynamicContext.getDiscountedPrice())
                 .targetCount(groupBuyActivityDiscountVO.getTarget())
                 .startTime(groupBuyActivityDiscountVO.getStartTime())
                 .endTime(groupBuyActivityDiscountVO.getEndTime())

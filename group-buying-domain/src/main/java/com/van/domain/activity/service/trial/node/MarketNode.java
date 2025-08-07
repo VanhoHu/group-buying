@@ -5,16 +5,21 @@ import com.van.domain.activity.model.entity.MarketProductEntity;
 import com.van.domain.activity.model.entity.TrialBalanceEntity;
 import com.van.domain.activity.model.valobj.GroupBuyActivityDiscountVO;
 import com.van.domain.activity.model.valobj.SkuVO;
+import com.van.domain.activity.service.discount.IDiscountCalculateService;
 import com.van.domain.activity.service.trial.AbstractGroupBuyMarketSupport;
 import com.van.domain.activity.service.trial.factory.DefaultActivityStrategyFactory;
 
 import com.van.domain.activity.service.trial.thread.QueryGroupBuyActivityDiscountVOThread;
 import com.van.domain.activity.service.trial.thread.QuerySkuVOFromDBThread;
 import com.van.types.design.framework.tree.StrategyHandler;
+import com.van.types.enums.ResponseCode;
+import com.van.types.exception.AppException;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 
 import javax.annotation.Resource;
+import java.math.BigDecimal;
+import java.util.Map;
 import java.util.concurrent.*;
 
 /**
@@ -28,6 +33,10 @@ public class MarketNode extends AbstractGroupBuyMarketSupport<MarketProductEntit
     private ThreadPoolExecutor threadPoolExecutor;
     @Resource
     private EndNode endNode;
+
+    @Resource
+    private Map<String, IDiscountCalculateService> discountCalculateServiceMap;
+
 
     @Override
     protected void multiThread(MarketProductEntity requestParameter, DefaultActivityStrategyFactory.DynamicContext dynamicContext) throws ExecutionException, InterruptedException, TimeoutException {
@@ -53,7 +62,21 @@ public class MarketNode extends AbstractGroupBuyMarketSupport<MarketProductEntit
     public TrialBalanceEntity doApply(MarketProductEntity requestParameter, DefaultActivityStrategyFactory.DynamicContext dynamicContext) throws Exception {
         log.info("拼团商品查询试算服务-MarketNode userId:{} requestParameter:{}", requestParameter.getUserId(), JSON.toJSONString(requestParameter));
 
-        // todo xfg 拼团优惠试算
+        GroupBuyActivityDiscountVO groupBuyActivityDiscountVO = dynamicContext.getGroupBuyActivityDiscountVO();
+        GroupBuyActivityDiscountVO.GroupBuyDiscount groupBuyDiscount = groupBuyActivityDiscountVO.getGroupBuyDiscount();
+
+        SkuVO skuVO = dynamicContext.getSkuVO();
+
+        IDiscountCalculateService discountCalculateService = discountCalculateServiceMap.get(groupBuyDiscount.getMarketPlan());
+        if (null == discountCalculateService) {
+            log.info("不存在{}类型的折扣计算服务，支持类型为:{}", groupBuyDiscount.getMarketPlan(), JSON.toJSONString(discountCalculateServiceMap.keySet()));
+            throw new AppException(ResponseCode.E0001.getCode(), ResponseCode.E0001.getInfo());
+        }
+
+        // 折扣价格
+        BigDecimal deductionPrice = discountCalculateService.calculate(requestParameter.getUserId(), skuVO.getOriginalPrice(), groupBuyDiscount);
+        dynamicContext.setDiscountedPrice(deductionPrice);
+
         return router(requestParameter, dynamicContext);
     }
 

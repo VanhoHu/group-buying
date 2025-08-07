@@ -231,3 +231,60 @@ Caused by: com.mysql.cj.exceptions.CJException: Access denied for user 'root'@'l
 25-08-07.16:00:09.747 [main            ] INFO  IndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":0.00,"endTime":1733566780000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":false,"isVisible":false,"originalPrice":100.00,"startTime":1733566780000,"targetCount":1}
 25-08-07.16:00:09.763 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
 25-08-07.16:00:09.791 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-07.17:22:37.723 [main            ] INFO  IndexGroupBuyMarketServiceTest - Starting IndexGroupBuyMarketServiceTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 100808 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-07.17:22:37.725 [main            ] INFO  IndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-08-07.17:22:40.464 [main            ] INFO  IndexGroupBuyMarketServiceTest - Started IndexGroupBuyMarketServiceTest in 3.322 seconds (JVM running for 4.742)
+25-08-07.17:22:40.948 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:22:40.994 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-07.17:22:42.926 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-07.17:22:43.018 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:雪雪的捞 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-07.17:22:43.018 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:22:43.018 [main            ] INFO  ZJCalculateService     - 优惠策略折扣计算:0
+25-08-07.17:22:43.018 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:22:43.020 [main            ] INFO  IndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:22:43.027 [main            ] INFO  IndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":0.00,"endTime":1733566780000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":false,"isVisible":false,"originalPrice":100.00,"startTime":1733566780000,"targetCount":1}
+25-08-07.17:22:43.046 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-07.17:22:43.073 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-07.17:25:42.825 [main            ] INFO  IndexGroupBuyMarketServiceTest - Starting IndexGroupBuyMarketServiceTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 101712 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-07.17:25:42.826 [main            ] INFO  IndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-08-07.17:25:45.552 [main            ] INFO  IndexGroupBuyMarketServiceTest - Started IndexGroupBuyMarketServiceTest in 3.238 seconds (JVM running for 4.411)
+25-08-07.17:25:45.997 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:25:46.044 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-07.17:25:47.988 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-07.17:25:48.073 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:雪雪的捞 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-07.17:25:48.073 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:25:48.073 [main            ] INFO  ZJCalculateService     - 优惠策略折扣计算:0
+25-08-07.17:25:48.073 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:25:48.074 [main            ] INFO  IndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:25:48.082 [main            ] INFO  IndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":80.00,"endTime":1733566780000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":false,"isVisible":false,"originalPrice":100.00,"startTime":1733566780000,"targetCount":1}
+25-08-07.17:25:48.097 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-07.17:25:48.107 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-07.17:27:34.806 [main            ] INFO  IndexGroupBuyMarketServiceTest - Starting IndexGroupBuyMarketServiceTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 38084 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-07.17:27:34.807 [main            ] INFO  IndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-08-07.17:27:37.241 [main            ] INFO  IndexGroupBuyMarketServiceTest - Started IndexGroupBuyMarketServiceTest in 2.924 seconds (JVM running for 3.929)
+25-08-07.17:27:37.660 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:27:37.706 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-07.17:27:39.597 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-07.17:27:39.664 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:雪雪的捞 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-07.17:27:39.665 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:27:39.665 [main            ] INFO  ZJCalculateService     - 优惠策略折扣计算:0
+25-08-07.17:27:39.665 [main            ] INFO  ZJCalculateService     - 优惠策略折扣计算:BASE
+25-08-07.17:27:39.665 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:27:39.666 [main            ] INFO  IndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:27:39.674 [main            ] INFO  IndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":80.00,"endTime":1733566780000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":false,"isVisible":false,"originalPrice":100.00,"startTime":1733566780000,"targetCount":1}
+25-08-07.17:27:39.704 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-07.17:27:39.729 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-07.17:32:43.151 [main            ] INFO  IndexGroupBuyMarketServiceTest - Starting IndexGroupBuyMarketServiceTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 117212 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-07.17:32:43.153 [main            ] INFO  IndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-08-07.17:32:45.604 [main            ] INFO  IndexGroupBuyMarketServiceTest - Started IndexGroupBuyMarketServiceTest in 2.959 seconds (JVM running for 4.023)
+25-08-07.17:32:46.015 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:32:46.059 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-07.17:32:47.937 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-07.17:32:48.014 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:雪雪的捞 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-07.17:32:48.014 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:32:48.014 [main            ] INFO  ZJCalculateService     - 优惠策略折扣计算，折扣人群标签 -:ALL_USERS
+25-08-07.17:32:48.015 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:32:48.016 [main            ] INFO  IndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-07.17:32:48.022 [main            ] INFO  IndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":80.00,"endTime":1733566780000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":false,"isVisible":false,"originalPrice":100.00,"startTime":1733566780000,"targetCount":1}
+25-08-07.17:32:48.035 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-07.17:32:48.041 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.

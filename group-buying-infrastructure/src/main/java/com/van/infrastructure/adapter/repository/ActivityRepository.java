@@ -1,6 +1,7 @@
 package com.van.infrastructure.adapter.repository;
 
 import com.van.domain.activity.adapter.repository.IActivityRepository;
+import com.van.domain.activity.model.valobj.DiscountTypeEnum;
 import com.van.domain.activity.model.valobj.GroupBuyActivityDiscountVO;
 import com.van.domain.activity.model.valobj.SkuVO;
 import com.van.infrastructure.dao.IGroupBuyActivityDao;
@@ -39,7 +40,7 @@ public class ActivityRepository implements IActivityRepository {
         GroupBuyActivityDiscountVO.GroupBuyDiscount groupBuyDiscount = GroupBuyActivityDiscountVO.GroupBuyDiscount.builder()
                 .discountName(discountInfo.getDiscountName())
                 .discountDesc(discountInfo.getDiscountDesc())
-                .discountType(discountInfo.getDiscountType())
+                .discountType(DiscountTypeEnum.get(discountInfo.getDiscountType()))
                 .marketPlan(discountInfo.getMarketPlan())
                 .marketExpr(discountInfo.getMarketExpr())
                 .tagId(discountInfo.getTagId())

@@ -3,12 +3,15 @@ package com.van.infrastructure.adapter.repository;
 import com.van.domain.activity.adapter.repository.IActivityRepository;
 import com.van.domain.activity.model.valobj.DiscountTypeEnum;
 import com.van.domain.activity.model.valobj.GroupBuyActivityDiscountVO;
+import com.van.domain.activity.model.valobj.SCSkuActivityVO;
 import com.van.domain.activity.model.valobj.SkuVO;
 import com.van.infrastructure.dao.IGroupBuyActivityDao;
 import com.van.infrastructure.dao.IGroupBuyDiscountDao;
+import com.van.infrastructure.dao.ISCSkuActivityDao;
 import com.van.infrastructure.dao.ISkuDao;
 import com.van.infrastructure.dao.po.GroupBuyActivityPO;
 import com.van.infrastructure.dao.po.GroupBuyDiscountPO;
+import com.van.infrastructure.dao.po.SCSkuActivityPO;
 import com.van.infrastructure.dao.po.SkuPO;
 import org.springframework.stereotype.Repository;
 
@@ -23,14 +26,15 @@ public class ActivityRepository implements IActivityRepository {
     private IGroupBuyActivityDao groupBuyActivityDao;
     @Resource
     private IGroupBuyDiscountDao groupBuyDiscountDao;
+    @Resource
+    private ISCSkuActivityDao skuActivityDao;
+
 
     @Override
-    public GroupBuyActivityDiscountVO queryGroupBuyActivityDiscountVO(String source, String channel) {
-        // 根据source、channe来查询配置中最新的有效活动
-        GroupBuyActivityPO groupBuyActivityReq = new GroupBuyActivityPO();
-        groupBuyActivityReq.setSource(source);
-        groupBuyActivityReq.setChannel(channel);
-        GroupBuyActivityPO activity = groupBuyActivityDao.queryValidActivity(groupBuyActivityReq);
+    public GroupBuyActivityDiscountVO queryGroupBuyActivityDiscountVO(Long activityId) {
+        // 根据activityId获取GroupBuyActivity活动对象
+        GroupBuyActivityPO activity = groupBuyActivityDao.queryValidActivityByActivityId(activityId);
+        if (null == activity) return null;
 
         // 根据得到的折扣ID，查询折扣配置
         String discountId = activity.getDiscountId();
@@ -49,9 +53,6 @@ public class ActivityRepository implements IActivityRepository {
         return GroupBuyActivityDiscountVO.builder()
                 .activityId(activity.getActivityId())
                 .activityName(activity.getActivityName())
-                .source(activity.getSource())
-                .channel(activity.getChannel())
-                .goodsId(activity.getGoodsId())
                 .groupBuyDiscount(groupBuyDiscount)
                 .groupType(activity.getGroupType())
                 .takeLimitCount(activity.getTakeLimitCount())
@@ -68,10 +69,30 @@ public class ActivityRepository implements IActivityRepository {
     @Override
     public SkuVO querySkuByGoodsId(String goodsId) {
         SkuPO sku = skuDao.querySkuByGoodsId(goodsId);
+        if (null == sku) return null;
         return SkuVO.builder()
                 .goodsId(sku.getGoodsId())
                 .goodsName(sku.getGoodsName())
                 .originalPrice(sku.getOriginalPrice())
                 .build();
     }
+
+    @Override
+    public SCSkuActivityVO querySCSkuActivityBySCGoodsId(String source, String channel, String goodsId) {
+        SCSkuActivityPO scSkuActivityReq = new SCSkuActivityPO();
+        scSkuActivityReq.setSource(source);
+        scSkuActivityReq.setChannel(channel);
+        scSkuActivityReq.setGoodsId(goodsId);
+
+        SCSkuActivityPO scSkuActivity = skuActivityDao.querySCSkuActivityBySCGoodsId(scSkuActivityReq);
+        if (null == scSkuActivity) return null;
+
+        return SCSkuActivityVO.builder()
+                .source(scSkuActivity.getSource())
+                .chanel(scSkuActivity.getChannel())
+                .activityId(scSkuActivity.getActivityId())
+                .goodsId(scSkuActivity.getGoodsId())
+                .build();
+    }
+
 }

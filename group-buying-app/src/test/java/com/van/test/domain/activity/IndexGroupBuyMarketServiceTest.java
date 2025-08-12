@@ -26,7 +26,7 @@ public class IndexGroupBuyMarketServiceTest {
         marketProductEntity.setUserId("雪雪的捞");
         marketProductEntity.setSource("s01");
         marketProductEntity.setChannel("c01");
-        marketProductEntity.setGoodsId("9890001");
+        marketProductEntity.setGoodsId("9890002");
 
         TrialBalanceEntity trialBalanceEntity = indexGroupBuyMarketService.indexMarketTrial(marketProductEntity);
         log.info("请求参数:{}", JSON.toJSONString(marketProductEntity));

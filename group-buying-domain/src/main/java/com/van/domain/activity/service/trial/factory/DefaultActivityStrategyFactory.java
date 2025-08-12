@@ -48,6 +48,9 @@ public class DefaultActivityStrategyFactory {
         private SkuVO skuVO;
         // 折后价格
         private BigDecimal discountedPrice;
+        // 活动可见性限制
+        private boolean visible;
+        // 活动可参与限制
+        private boolean enable;
     }
-
 }

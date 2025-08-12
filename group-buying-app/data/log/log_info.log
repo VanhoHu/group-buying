@@ -634,3 +634,95 @@ Caused by: java.net.ConnectException: Connection refused: no further information
 25-08-12.16:55:43.780 [main            ] INFO  ErrorNode              - 商品无拼团营销配置 9890002
 25-08-12.16:55:43.827 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
 25-08-12.16:55:43.846 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-12.20:02:55.444 [main            ] INFO  IndexGroupBuyMarketServiceTest - Starting IndexGroupBuyMarketServiceTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 147724 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-12.20:02:55.447 [main            ] INFO  IndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-08-12.20:02:56.760 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-12.20:02:56.766 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-12.20:02:56.822 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 27 ms. Found 0 Redis repository interfaces.
+25-08-12.20:02:58.561 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-12.20:02:59.449 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-12.20:02:59.476 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-12.20:03:01.519 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-12.20:03:01.587 [main            ] INFO  IndexGroupBuyMarketServiceTest - Started IndexGroupBuyMarketServiceTest in 6.746 seconds (JVM running for 8.297)
+25-08-12.20:03:02.082 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:dacihua requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:03:02.126 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-12.20:03:03.191 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-12.20:03:03.261 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:dacihua 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-12.20:03:03.261 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:dacihua requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:03:03.262 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算，折扣人群标签 -:ALL_USERS
+25-08-12.20:03:03.262 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:dacihua requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:03:03.275 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:dacihua 属于活动标签范围:true; 是否可见、可参与：false,false
+25-08-12.20:03:03.276 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:dacihua requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:03:03.277 [main            ] INFO  IndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:03:03.284 [main            ] INFO  IndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":90.00,"endTime":1733566780000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":true,"isVisible":true,"originalPrice":100.00,"startTime":1733566780000,"targetCount":1}
+25-08-12.20:03:03.346 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-12.20:03:03.364 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-12.20:04:55.628 [main            ] INFO  IndexGroupBuyMarketServiceTest - Starting IndexGroupBuyMarketServiceTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 145732 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-12.20:04:55.630 [main            ] INFO  IndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-08-12.20:04:56.657 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-12.20:04:56.661 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-12.20:04:56.702 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 24 ms. Found 0 Redis repository interfaces.
+25-08-12.20:04:58.909 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-12.20:04:59.836 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-12.20:04:59.856 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-12.20:05:01.738 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-12.20:05:01.795 [main            ] INFO  IndexGroupBuyMarketServiceTest - Started IndexGroupBuyMarketServiceTest in 6.698 seconds (JVM running for 7.761)
+25-08-12.20:05:02.356 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-12.20:05:02.406 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-12.20:05:03.479 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-12.20:05:03.543 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:雪雪的捞 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-12.20:05:03.543 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-12.20:05:03.543 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算，折扣人群标签 -:ALL_USERS
+25-08-12.20:05:03.543 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-12.20:05:03.557 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:雪雪的捞 属于活动标签范围:true; 是否可见、可参与：true,true
+25-08-12.20:05:03.558 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-12.20:05:03.559 [main            ] INFO  IndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
+25-08-12.20:05:03.566 [main            ] INFO  IndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":90.00,"endTime":1733566780000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":true,"isVisible":true,"originalPrice":100.00,"startTime":1733566780000,"targetCount":1}
+25-08-12.20:05:03.606 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-12.20:05:03.618 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-12.20:05:29.630 [main            ] INFO  IndexGroupBuyMarketServiceTest - Starting IndexGroupBuyMarketServiceTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 147388 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-12.20:05:29.631 [main            ] INFO  IndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-08-12.20:05:30.669 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-12.20:05:30.674 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-12.20:05:30.733 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 35 ms. Found 0 Redis repository interfaces.
+25-08-12.20:05:33.213 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-12.20:05:34.209 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-12.20:05:34.230 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-12.20:05:36.221 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-12.20:05:36.282 [main            ] INFO  IndexGroupBuyMarketServiceTest - Started IndexGroupBuyMarketServiceTest in 7.162 seconds (JVM running for 8.532)
+25-08-12.20:05:36.871 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:dacihua requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:05:36.920 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-12.20:05:38.012 [pool-2-thread-1 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-12.20:05:38.090 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:dacihua 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-12.20:05:38.090 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:dacihua requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:05:38.091 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算，折扣人群标签 -:ALL_USERS
+25-08-12.20:05:38.091 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:dacihua requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:05:38.105 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:dacihua 属于活动标签范围:true; 是否可见、可参与：true,true
+25-08-12.20:05:38.105 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:dacihua requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:05:38.106 [main            ] INFO  IndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:05:38.114 [main            ] INFO  IndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":90.00,"endTime":1733566780000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":true,"isVisible":true,"originalPrice":100.00,"startTime":1733566780000,"targetCount":1}
+25-08-12.20:05:38.173 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-12.20:05:38.189 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-12.20:12:14.435 [main            ] INFO  IndexGroupBuyMarketServiceTest - Starting IndexGroupBuyMarketServiceTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 145584 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-12.20:12:14.437 [main            ] INFO  IndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
+25-08-12.20:12:15.478 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-12.20:12:15.478 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-12.20:12:15.521 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 23 ms. Found 0 Redis repository interfaces.
+25-08-12.20:12:17.943 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-12.20:12:18.900 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-12.20:12:18.922 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-12.20:12:20.995 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-12.20:12:21.169 [main            ] INFO  IndexGroupBuyMarketServiceTest - Started IndexGroupBuyMarketServiceTest in 7.246 seconds (JVM running for 8.507)
+25-08-12.20:12:21.588 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:dacihua requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:12:21.629 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-12.20:12:22.724 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-12.20:12:22.802 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:dacihua 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-12.20:12:22.802 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:dacihua requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:12:22.802 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算，折扣人群标签 -:ALL_USERS
+25-08-12.20:12:22.804 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:dacihua requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:12:22.820 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:dacihua 属于活动标签范围:true; 是否可见、可参与：false,true
+25-08-12.20:12:22.820 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:dacihua requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:12:22.820 [main            ] INFO  IndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"dacihua"}
+25-08-12.20:12:22.830 [main            ] INFO  IndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":90.00,"endTime":1733566780000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":true,"isVisible":true,"originalPrice":100.00,"startTime":1733566780000,"targetCount":1}
+25-08-12.20:12:22.891 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-12.20:12:22.910 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.

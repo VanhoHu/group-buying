@@ -13,6 +13,7 @@ import com.van.infrastructure.dao.po.GroupBuyActivityPO;
 import com.van.infrastructure.dao.po.GroupBuyDiscountPO;
 import com.van.infrastructure.dao.po.SCSkuActivityPO;
 import com.van.infrastructure.dao.po.SkuPO;
+import com.van.infrastructure.dcc.DCCService;
 import com.van.infrastructure.redis.IRedisService;
 import org.redisson.api.RBitSet;
 import org.springframework.stereotype.Repository;
@@ -33,6 +34,8 @@ public class ActivityRepository implements IActivityRepository {
 
     @Resource
     private IRedisService redisService;
+    @Resource
+    private DCCService dccService;
 
 
     @Override
@@ -108,5 +111,16 @@ public class ActivityRepository implements IActivityRepository {
         return bitSet.get(redisService.getIndexFromUserId(userId));
 
     }
+
+    @Override
+    public boolean downgradeSwitch() {
+        return dccService.isDowngradeSwitch();
+    }
+
+    @Override
+    public boolean cutRange(String userId) {
+        return dccService.isCutRange(userId);
+    }
+
 
 }

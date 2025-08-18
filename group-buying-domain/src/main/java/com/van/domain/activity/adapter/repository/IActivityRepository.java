@@ -14,4 +14,9 @@ public interface IActivityRepository {
     SCSkuActivityVO querySCSkuActivityBySCGoodsId(String source, String channel, String goodsId);
 
     boolean isUserInTagRange(String userId, String tagId);
+
+    boolean downgradeSwitch();
+
+    boolean cutRange(String userId);
+
 }

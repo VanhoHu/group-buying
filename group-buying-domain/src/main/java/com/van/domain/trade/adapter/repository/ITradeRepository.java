@@ -1,0 +1,16 @@
+package com.van.domain.trade.adapter.repository;
+
+import com.van.domain.trade.model.aggregate.GroupBuyOrderAggregate;
+import com.van.domain.trade.model.entity.MarketPayOrderEntity;
+import com.van.domain.trade.model.valobj.GroupBuyProgressVO;
+
+//交易仓储服务接口
+public interface ITradeRepository {
+
+    MarketPayOrderEntity queryUnpaidMarketPayOrderEntityByOutTradeNo(String userId, String outTradeNo);
+
+    MarketPayOrderEntity lockMarketPayOrder(GroupBuyOrderAggregate groupBuyOrderAggregate);
+
+    GroupBuyProgressVO queryGroupBuyProgress(String teamId);
+
+}

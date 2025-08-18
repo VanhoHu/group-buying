@@ -1,0 +1,17 @@
+package com.van.domain.trade.model.valobj;
+
+import lombok.*;
+@Getter
+@Builder
+@AllArgsConstructor
+@NoArgsConstructor
+public class GroupBuyProgressVO {
+
+    /** 目标数量 */
+    private Integer targetCount;
+    /** 完成数量 */
+    private Integer completeCount;
+    /** 锁单数量 */
+    private Integer lockCount;
+
+}

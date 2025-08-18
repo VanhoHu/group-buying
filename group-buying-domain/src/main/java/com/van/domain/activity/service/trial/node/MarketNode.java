@@ -42,7 +42,8 @@ public class MarketNode extends AbstractGroupBuyMarketSupport<MarketProductEntit
     @Override
     protected void multiThread(MarketProductEntity requestParameter, DefaultActivityStrategyFactory.DynamicContext dynamicContext) throws ExecutionException, InterruptedException, TimeoutException {
         // 异步查询活动配置
-        QueryGroupBuyActivityDiscountVOThread queryGroupBuyActivityDiscountVOThreadTask = new QueryGroupBuyActivityDiscountVOThread(requestParameter.getSource(), requestParameter.getChannel(), requestParameter.getGoodsId(), repository);
+        QueryGroupBuyActivityDiscountVOThread queryGroupBuyActivityDiscountVOThreadTask = new
+                QueryGroupBuyActivityDiscountVOThread(requestParameter.getActivityId(), requestParameter.getSource(), requestParameter.getChannel(), requestParameter.getGoodsId(), repository);
         FutureTask<GroupBuyActivityDiscountVO> groupBuyActivityDiscountVOFutureTask = new FutureTask<>(queryGroupBuyActivityDiscountVOThreadTask);
         threadPoolExecutor.execute(groupBuyActivityDiscountVOFutureTask);
 

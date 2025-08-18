@@ -14,7 +14,7 @@ public class ZKCalculateService extends AbstractDiscountCalculateService {
 
     @Override
     public BigDecimal doCalculate(BigDecimal originalPrice, GroupBuyActivityDiscountVO.GroupBuyDiscount groupBuyDiscount) {
-        log.info("优惠策略折扣计算，折扣人群标签 -:{}", DiscountTypeEnum.get(groupBuyDiscount.getDiscountType().getCode()));
+        log.info("优惠策略折扣计算 -白分比折扣，折扣人群标签 -:{}", DiscountTypeEnum.get(groupBuyDiscount.getDiscountType().getCode()));
 
         // 折扣表达式 - 折扣百分比
         String marketExpr = groupBuyDiscount.getMarketExpr();

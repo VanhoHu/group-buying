@@ -1,0 +1,1 @@
+package com.van.domain.yyy.adapter.repository;

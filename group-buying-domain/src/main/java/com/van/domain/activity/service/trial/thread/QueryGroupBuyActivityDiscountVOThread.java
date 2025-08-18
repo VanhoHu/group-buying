@@ -22,6 +22,10 @@ public class QueryGroupBuyActivityDiscountVOThread implements Callable<GroupBuyA
      * 商品ID
      */
     private final String goodsId;
+    /**
+     * 活动ID
+     */
+    private final Long activityId;
 
 
     /**
@@ -29,7 +33,8 @@ public class QueryGroupBuyActivityDiscountVOThread implements Callable<GroupBuyA
      */
     private final IActivityRepository activityRepository;
 
-    public QueryGroupBuyActivityDiscountVOThread(String source, String channel, String goodsId, IActivityRepository activityRepository) {
+    public QueryGroupBuyActivityDiscountVOThread(Long activityId, String source, String channel, String goodsId, IActivityRepository activityRepository) {
+        this.activityId = activityId;
         this.source = source;
         this.channel = channel;
         this.goodsId = goodsId;
@@ -38,10 +43,17 @@ public class QueryGroupBuyActivityDiscountVOThread implements Callable<GroupBuyA
 
     @Override
     public GroupBuyActivityDiscountVO call() throws Exception {
-        // 查询渠道商品活动配置关联配置
-        SCSkuActivityVO scSkuActivityVO = activityRepository.querySCSkuActivityBySCGoodsId(source, channel, goodsId);
-        if (null == scSkuActivityVO) return null;
+
+        // 判断是否存在可用的活动ID
+        Long availableActivityId = activityId;
+        if (null == activityId){
+            // 查询渠道商品活动配置关联配置
+            SCSkuActivityVO scSkuActivityVO = activityRepository.querySCSkuActivityBySCGoodsId(source, channel, goodsId);
+            if (null == scSkuActivityVO) return null;
+            availableActivityId = scSkuActivityVO.getActivityId();
+        }
+
         // 查询活动配置
-        return activityRepository.queryGroupBuyActivityDiscountVO(scSkuActivityVO.getActivityId());
+        return activityRepository.queryGroupBuyActivityDiscountVO(availableActivityId);
     }
 }

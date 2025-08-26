@@ -60,3 +60,408 @@
 25-08-26.19:42:36.129 [main            ] INFO  MultiLinkTest          - Started MultiLinkTest in 8.155 seconds (JVM running for 9.37)
 25-08-26.19:42:36.398 [main            ] INFO  RuleLogic202           - link multiple RuleLogic202
 25-08-26.19:42:36.591 [main            ] INFO  MultiLinkTest          - 测试结果:{"age":"hi 小傅哥！"}
+25-08-26.21:44:33.833 [main            ] INFO  MarketTradeControllerTest - Starting MarketTradeControllerTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 171600 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-26.21:44:33.833 [main            ] INFO  MarketTradeControllerTest - The following 1 profile is active: "dev"
+25-08-26.21:44:35.348 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-26.21:44:35.354 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-26.21:44:35.422 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 42 ms. Found 0 Redis repository interfaces.
+25-08-26.21:44:35.881 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$545a98ed] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:44:36.454 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:44:36.799 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-26.21:44:37.726 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.21:44:37.744 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.21:44:37.800 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:44:40.536 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-26.21:44:40.593 [main            ] INFO  MarketTradeControllerTest - Started MarketTradeControllerTest in 7.453 seconds (JVM running for 9.095)
+25-08-26.21:44:41.086 [main            ] INFO  MarketTradeController  - 营销交易锁单:勒布朗詹姆斯 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"450515255652","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:44:41.094 [main            ] INFO  TradeLockOrderService  - Trade-查询未支付营销订单:勒布朗詹姆斯 outTradeNo:450515255652
+25-08-26.21:44:41.125 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-26.21:44:42.266 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-26.21:44:42.322 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:44:42.322 [main            ] INFO  SwitchNode             - 拼团商品查询试算服务-SwitchNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:44:42.346 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:勒布朗詹姆斯 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-26.21:44:42.346 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:44:42.346 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算 -满减，折扣人群标签 -:ALL_USERS
+25-08-26.21:44:42.346 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:44:42.354 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:勒布朗詹姆斯 属于活动标签范围:true; 是否可见、可参与：true,true
+25-08-26.21:44:42.354 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:44:42.354 [main            ] INFO  TradeLockOrderService  - Trade-锁定营销优惠支付订单:勒布朗詹姆斯 activityId:100123 goodsId:9890001
+25-08-26.21:44:42.354 [main            ] INFO  ActivityUsabilityRuleFilter - 交易规则过滤-活动的可用性校验勒布朗詹姆斯 activityId:100123
+25-08-26.21:44:42.363 [main            ] INFO  ActivityUsabilityRuleFilter - 活动的可用性校验，非可参与时间范围 activityId:100123
+25-08-26.21:44:42.363 [main            ] ERROR MarketTradeController  - 营销交易锁单业务异常:勒布朗詹姆斯 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"450515255652","source":"s01","userId":"勒布朗詹姆斯"}
+com.van.types.exception.AppException: null
+	at com.van.domain.trade.service.lock.filter.ActivityUsabilityRuleFilter.apply(ActivityUsabilityRuleFilter.java:43)
+	at com.van.domain.trade.service.lock.filter.ActivityUsabilityRuleFilter.apply(ActivityUsabilityRuleFilter.java:19)
+	at com.van.types.design.framework.link.multiple.chain.BusinessLinkedList.apply(BusinessLinkedList.java:17)
+	at com.van.domain.trade.service.TradeLockOrderService.lockMarketPayOrder(TradeLockOrderService.java:42)
+	at com.van.trigger.http.MarketTradeController.lockMarketPayOrder(MarketTradeController.java:111)
+	at com.van.test.trigger.http.MarketTradeControllerTest.test_lockMarketPayOrder(MarketTradeControllerTest.java:35)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestExecutionCallbacks.evaluate(RunBeforeTestExecutionCallbacks.java:74)
+	at org.springframework.test.context.junit4.statements.RunAfterTestExecutionCallbacks.evaluate(RunAfterTestExecutionCallbacks.java:84)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestMethodCallbacks.evaluate(RunBeforeTestMethodCallbacks.java:75)
+	at org.springframework.test.context.junit4.statements.RunAfterTestMethodCallbacks.evaluate(RunAfterTestMethodCallbacks.java:86)
+	at org.springframework.test.context.junit4.statements.SpringRepeat.evaluate(SpringRepeat.java:84)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:251)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:97)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestClassCallbacks.evaluate(RunBeforeTestClassCallbacks.java:61)
+	at org.springframework.test.context.junit4.statements.RunAfterTestClassCallbacks.evaluate(RunAfterTestClassCallbacks.java:70)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.run(SpringJUnit4ClassRunner.java:190)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+	at com.intellij.junit4.JUnit4IdeaTestRunner.startRunnerWithArgs(JUnit4IdeaTestRunner.java:69)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+25-08-26.21:44:42.373 [main            ] INFO  MarketTradeControllerTest - 测试结果 req:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"450515255652","source":"s01","userId":"勒布朗詹姆斯"} res:{"code":"E0102","info":"不在拼团活动有效时间内"}
+25-08-26.21:44:42.398 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-26.21:44:42.416 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-26.21:46:28.334 [main            ] INFO  MarketTradeControllerTest - Starting MarketTradeControllerTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 171840 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-26.21:46:28.334 [main            ] INFO  MarketTradeControllerTest - The following 1 profile is active: "dev"
+25-08-26.21:46:29.581 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-26.21:46:29.587 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-26.21:46:29.644 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 35 ms. Found 0 Redis repository interfaces.
+25-08-26.21:46:30.030 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$375210bf] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:46:30.350 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:46:31.401 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-26.21:46:32.360 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.21:46:32.382 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.21:46:32.428 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:46:35.479 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-26.21:46:35.564 [main            ] INFO  MarketTradeControllerTest - Started MarketTradeControllerTest in 7.707 seconds (JVM running for 8.88)
+25-08-26.21:46:36.180 [main            ] INFO  MarketTradeController  - 营销交易锁单:勒布朗詹姆斯 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"406321651506","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:46:36.185 [main            ] INFO  TradeLockOrderService  - Trade-查询未支付营销订单:勒布朗詹姆斯 outTradeNo:406321651506
+25-08-26.21:46:36.213 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-26.21:46:37.403 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-26.21:46:37.454 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:46:37.460 [main            ] INFO  SwitchNode             - 拼团商品查询试算服务-SwitchNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:46:37.481 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:勒布朗詹姆斯 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-26.21:46:37.482 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:46:37.482 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算 -满减，折扣人群标签 -:ALL_USERS
+25-08-26.21:46:37.482 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:46:37.487 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:勒布朗詹姆斯 属于活动标签范围:true; 是否可见、可参与：true,true
+25-08-26.21:46:37.487 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:46:37.493 [main            ] INFO  TradeLockOrderService  - Trade-锁定营销优惠支付订单:勒布朗詹姆斯 activityId:100123 goodsId:9890001
+25-08-26.21:46:37.493 [main            ] INFO  ActivityUsabilityRuleFilter - 交易规则过滤-活动的可用性校验勒布朗詹姆斯 activityId:100123
+25-08-26.21:46:37.500 [main            ] INFO  ActivityUsabilityRuleFilter - 活动的可用性校验，非可参与时间范围 activityId:100123
+25-08-26.21:46:37.504 [main            ] ERROR MarketTradeController  - 营销交易锁单业务异常:勒布朗詹姆斯 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"406321651506","source":"s01","userId":"勒布朗詹姆斯"}
+com.van.types.exception.AppException: null
+	at com.van.domain.trade.service.lock.filter.ActivityUsabilityRuleFilter.apply(ActivityUsabilityRuleFilter.java:43)
+	at com.van.domain.trade.service.lock.filter.ActivityUsabilityRuleFilter.apply(ActivityUsabilityRuleFilter.java:19)
+	at com.van.types.design.framework.link.multiple.chain.BusinessLinkedList.apply(BusinessLinkedList.java:17)
+	at com.van.domain.trade.service.TradeLockOrderService.lockMarketPayOrder(TradeLockOrderService.java:42)
+	at com.van.trigger.http.MarketTradeController.lockMarketPayOrder(MarketTradeController.java:111)
+	at com.van.test.trigger.http.MarketTradeControllerTest.test_lockMarketPayOrder(MarketTradeControllerTest.java:35)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestExecutionCallbacks.evaluate(RunBeforeTestExecutionCallbacks.java:74)
+	at org.springframework.test.context.junit4.statements.RunAfterTestExecutionCallbacks.evaluate(RunAfterTestExecutionCallbacks.java:84)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestMethodCallbacks.evaluate(RunBeforeTestMethodCallbacks.java:75)
+	at org.springframework.test.context.junit4.statements.RunAfterTestMethodCallbacks.evaluate(RunAfterTestMethodCallbacks.java:86)
+	at org.springframework.test.context.junit4.statements.SpringRepeat.evaluate(SpringRepeat.java:84)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:251)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:97)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestClassCallbacks.evaluate(RunBeforeTestClassCallbacks.java:61)
+	at org.springframework.test.context.junit4.statements.RunAfterTestClassCallbacks.evaluate(RunAfterTestClassCallbacks.java:70)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.run(SpringJUnit4ClassRunner.java:190)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+	at com.intellij.junit4.JUnit4IdeaTestRunner.startRunnerWithArgs(JUnit4IdeaTestRunner.java:69)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+25-08-26.21:46:37.507 [main            ] INFO  MarketTradeControllerTest - 测试结果 req:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"406321651506","source":"s01","userId":"勒布朗詹姆斯"} res:{"code":"E0102","info":"不在拼团活动有效时间内"}
+25-08-26.21:46:37.535 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-26.21:46:37.548 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-26.21:47:44.315 [main            ] INFO  MarketTradeControllerTest - Starting MarketTradeControllerTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 167124 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-26.21:47:44.320 [main            ] INFO  MarketTradeControllerTest - The following 1 profile is active: "dev"
+25-08-26.21:47:45.382 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-26.21:47:45.387 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-26.21:47:45.439 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 32 ms. Found 0 Redis repository interfaces.
+25-08-26.21:47:45.798 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$375210bf] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:47:46.187 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:47:47.190 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-26.21:47:48.112 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.21:47:48.133 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.21:47:48.183 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:47:50.994 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-26.21:47:51.060 [main            ] INFO  MarketTradeControllerTest - Started MarketTradeControllerTest in 7.194 seconds (JVM running for 8.274)
+25-08-26.21:47:51.500 [main            ] INFO  MarketTradeController  - 营销交易锁单:勒布朗詹姆斯 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"375580648531","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:47:51.500 [main            ] INFO  TradeLockOrderService  - Trade-查询未支付营销订单:勒布朗詹姆斯 outTradeNo:375580648531
+25-08-26.21:47:51.535 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-26.21:47:52.645 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-26.21:47:52.713 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:47:52.713 [main            ] INFO  SwitchNode             - 拼团商品查询试算服务-SwitchNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:47:52.743 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:勒布朗詹姆斯 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-26.21:47:52.743 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:47:52.743 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算 -满减，折扣人群标签 -:ALL_USERS
+25-08-26.21:47:52.743 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:47:52.748 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:勒布朗詹姆斯 属于活动标签范围:true; 是否可见、可参与：true,true
+25-08-26.21:47:52.748 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:47:52.755 [main            ] INFO  TradeLockOrderService  - Trade-锁定营销优惠支付订单:勒布朗詹姆斯 activityId:100123 goodsId:9890001
+25-08-26.21:47:52.758 [main            ] INFO  ActivityUsabilityRuleFilter - 交易规则过滤-活动的可用性校验 userId勒布朗詹姆斯 activityId:100123
+25-08-26.21:47:52.763 [main            ] INFO  UserTakeLimitRuleFilter - 交易规则过滤-用户参与次数校验勒布朗詹姆斯 activityId:100123
+25-08-26.21:47:52.770 [main            ] INFO  UserTakeLimitRuleFilter - 用户参与次数校验，已达可参与上限 activityId:100123
+25-08-26.21:47:52.773 [main            ] ERROR MarketTradeController  - 营销交易锁单业务异常:勒布朗詹姆斯 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"375580648531","source":"s01","userId":"勒布朗詹姆斯"}
+com.van.types.exception.AppException: null
+	at com.van.domain.trade.service.lock.filter.UserTakeLimitRuleFilter.apply(UserTakeLimitRuleFilter.java:35)
+	at com.van.domain.trade.service.lock.filter.UserTakeLimitRuleFilter.apply(UserTakeLimitRuleFilter.java:17)
+	at com.van.types.design.framework.link.multiple.chain.BusinessLinkedList.apply(BusinessLinkedList.java:17)
+	at com.van.domain.trade.service.TradeLockOrderService.lockMarketPayOrder(TradeLockOrderService.java:42)
+	at com.van.trigger.http.MarketTradeController.lockMarketPayOrder(MarketTradeController.java:111)
+	at com.van.test.trigger.http.MarketTradeControllerTest.test_lockMarketPayOrder(MarketTradeControllerTest.java:35)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestExecutionCallbacks.evaluate(RunBeforeTestExecutionCallbacks.java:74)
+	at org.springframework.test.context.junit4.statements.RunAfterTestExecutionCallbacks.evaluate(RunAfterTestExecutionCallbacks.java:84)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestMethodCallbacks.evaluate(RunBeforeTestMethodCallbacks.java:75)
+	at org.springframework.test.context.junit4.statements.RunAfterTestMethodCallbacks.evaluate(RunAfterTestMethodCallbacks.java:86)
+	at org.springframework.test.context.junit4.statements.SpringRepeat.evaluate(SpringRepeat.java:84)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:251)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:97)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestClassCallbacks.evaluate(RunBeforeTestClassCallbacks.java:61)
+	at org.springframework.test.context.junit4.statements.RunAfterTestClassCallbacks.evaluate(RunAfterTestClassCallbacks.java:70)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.run(SpringJUnit4ClassRunner.java:190)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+	at com.intellij.junit4.JUnit4IdeaTestRunner.startRunnerWithArgs(JUnit4IdeaTestRunner.java:69)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+25-08-26.21:47:52.783 [main            ] INFO  MarketTradeControllerTest - 测试结果 req:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"375580648531","source":"s01","userId":"勒布朗詹姆斯"} res:{"code":"E0103","info":"当前用户参与此拼团次数已达上限"}
+25-08-26.21:47:52.813 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-26.21:47:52.838 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-26.21:50:14.922 [main            ] INFO  MarketTradeControllerTest - Starting MarketTradeControllerTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 169288 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-26.21:50:14.928 [main            ] INFO  MarketTradeControllerTest - The following 1 profile is active: "dev"
+25-08-26.21:50:16.010 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-26.21:50:16.010 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-26.21:50:16.075 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 39 ms. Found 0 Redis repository interfaces.
+25-08-26.21:50:16.455 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$8f496278] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:50:16.843 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:50:17.859 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-26.21:50:18.818 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.21:50:18.839 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.21:50:18.889 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:50:21.609 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-26.21:50:21.669 [main            ] INFO  MarketTradeControllerTest - Started MarketTradeControllerTest in 7.192 seconds (JVM running for 8.251)
+25-08-26.21:50:22.112 [main            ] INFO  MarketTradeController  - 营销交易锁单:勒布朗詹姆斯 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"792832073013","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:50:22.117 [main            ] INFO  TradeLockOrderService  - Trade-查询未支付营销订单:勒布朗詹姆斯 outTradeNo:792832073013
+25-08-26.21:50:22.150 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-26.21:50:23.282 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-26.21:50:23.338 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:50:23.338 [main            ] INFO  SwitchNode             - 拼团商品查询试算服务-SwitchNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:50:23.365 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:勒布朗詹姆斯 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-26.21:50:23.365 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:50:23.369 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算 -满减，折扣人群标签 -:ALL_USERS
+25-08-26.21:50:23.369 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:50:23.371 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:勒布朗詹姆斯 属于活动标签范围:true; 是否可见、可参与：true,true
+25-08-26.21:50:23.371 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:50:23.379 [main            ] INFO  TradeLockOrderService  - Trade-锁定营销优惠支付订单:勒布朗詹姆斯 activityId:100123 goodsId:9890001
+25-08-26.21:50:23.379 [main            ] INFO  ActivityUsabilityRuleFilter - 交易规则过滤-活动的可用性校验 userId:勒布朗詹姆斯 activityId:100123
+25-08-26.21:50:23.387 [main            ] INFO  UserTakeLimitRuleFilter - 交易规则过滤-用户参与次数校验勒布朗詹姆斯 activityId:100123
+25-08-26.21:50:23.499 [main            ] ERROR MarketTradeController  - 营销交易锁单服务失败:勒布朗詹姆斯 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"792832073013","source":"s01","userId":"勒布朗詹姆斯"}
+org.springframework.jdbc.BadSqlGrammarException: 
+### Error updating database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'biz_id' in 'field list'
+### The error may exist in file [D:\MyProjects\group-buying\group-buying-app\target\classes\mybatis\mapper\GroupBuyOrderListMapper.xml]
+### The error may involve com.van.infrastructure.dao.IGroupBuyOrderListDao.insert-Inline
+### The error occurred while setting parameters
+### SQL: insert into group_buy_order_list(             user_id, team_id, order_id, activity_id, start_time,             end_time, goods_id, source, channel, original_price,             deduction_price, status, out_trade_no, biz_id, create_time, update_time         )         values(                   ?, ?, ?, ?, ?,                   ?, ?, ?, ?, ?,                   ?, ?, ?, ?, now(), now()               )
+### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'biz_id' in 'field list'
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: Unknown column 'biz_id' in 'field list'
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:239)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:70)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:91)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:441)
+	at com.sun.proxy.$Proxy96.insert(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:272)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:62)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:152)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:85)
+	at com.sun.proxy.$Proxy103.insert(Unknown Source)
+	at com.van.infrastructure.adapter.repository.TradeRepository.lockMarketPayOrder(TradeRepository.java:119)
+	at com.van.infrastructure.adapter.repository.TradeRepository$$FastClassBySpringCGLIB$$e25a3c7c.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:793)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:388)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:708)
+	at com.van.infrastructure.adapter.repository.TradeRepository$$EnhancerBySpringCGLIB$$1b602d4d.lockMarketPayOrder(<generated>)
+	at com.van.domain.trade.service.TradeLockOrderService.lockMarketPayOrder(TradeLockOrderService.java:60)
+	at com.van.trigger.http.MarketTradeController.lockMarketPayOrder(MarketTradeController.java:111)
+	at com.van.test.trigger.http.MarketTradeControllerTest.test_lockMarketPayOrder(MarketTradeControllerTest.java:35)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestExecutionCallbacks.evaluate(RunBeforeTestExecutionCallbacks.java:74)
+	at org.springframework.test.context.junit4.statements.RunAfterTestExecutionCallbacks.evaluate(RunAfterTestExecutionCallbacks.java:84)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestMethodCallbacks.evaluate(RunBeforeTestMethodCallbacks.java:75)
+	at org.springframework.test.context.junit4.statements.RunAfterTestMethodCallbacks.evaluate(RunAfterTestMethodCallbacks.java:86)
+	at org.springframework.test.context.junit4.statements.SpringRepeat.evaluate(SpringRepeat.java:84)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:251)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:97)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestClassCallbacks.evaluate(RunBeforeTestClassCallbacks.java:61)
+	at org.springframework.test.context.junit4.statements.RunAfterTestClassCallbacks.evaluate(RunAfterTestClassCallbacks.java:70)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.run(SpringJUnit4ClassRunner.java:190)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+	at com.intellij.junit4.JUnit4IdeaTestRunner.startRunnerWithArgs(JUnit4IdeaTestRunner.java:69)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+Caused by: java.sql.SQLSyntaxErrorException: Unknown column 'biz_id' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:97)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:953)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:370)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:47)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:74)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:184)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:427)
+	... 58 common frames omitted
+25-08-26.21:50:23.506 [main            ] INFO  MarketTradeControllerTest - 测试结果 req:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"792832073013","source":"s01","userId":"勒布朗詹姆斯"} res:{"code":"0001","info":"未知失败"}
+25-08-26.21:50:23.536 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-26.21:50:23.559 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-26.21:53:42.870 [main            ] INFO  MarketTradeControllerTest - Starting MarketTradeControllerTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 150592 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-26.21:53:42.872 [main            ] INFO  MarketTradeControllerTest - The following 1 profile is active: "dev"
+25-08-26.21:53:44.126 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-26.21:53:44.133 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-26.21:53:44.207 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 48 ms. Found 0 Redis repository interfaces.
+25-08-26.21:53:44.629 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$375210bf] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:53:45.020 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:53:46.037 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-26.21:53:47.009 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.21:53:47.031 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.21:53:47.081 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:53:49.930 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-26.21:53:50.005 [main            ] INFO  MarketTradeControllerTest - Started MarketTradeControllerTest in 7.728 seconds (JVM running for 8.861)
+25-08-26.21:53:50.473 [main            ] INFO  MarketTradeController  - 营销交易锁单:勒布朗詹姆斯 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"796239794967","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:53:50.475 [main            ] INFO  TradeLockOrderService  - Trade-查询未支付营销订单:勒布朗詹姆斯 outTradeNo:796239794967
+25-08-26.21:53:50.504 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-26.21:53:51.610 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-26.21:53:51.662 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:53:51.664 [main            ] INFO  SwitchNode             - 拼团商品查询试算服务-SwitchNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:53:51.688 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:勒布朗詹姆斯 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-26.21:53:51.688 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:53:51.688 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算 -满减，折扣人群标签 -:ALL_USERS
+25-08-26.21:53:51.688 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:53:51.692 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:勒布朗詹姆斯 属于活动标签范围:true; 是否可见、可参与：false,false
+25-08-26.21:53:51.692 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
+25-08-26.21:53:51.697 [main            ] INFO  TradeLockOrderService  - Trade-锁定营销优惠支付订单:勒布朗詹姆斯 activityId:100123 goodsId:9890001
+25-08-26.21:53:51.699 [main            ] INFO  ActivityUsabilityRuleFilter - 交易规则过滤-活动的可用性校验 userId:勒布朗詹姆斯 activityId:100123
+25-08-26.21:53:51.706 [main            ] INFO  UserTakeLimitRuleFilter - 交易规则过滤-用户参与次数校验勒布朗詹姆斯 activityId:100123
+25-08-26.21:53:51.748 [main            ] INFO  MarketTradeController  - 交易锁单成功！:勒布朗詹姆斯 marketPayOrderEntity:{"deductionPrice":10.00,"orderId":"779441974228","tradeOrderStatusEnumVO":"CREATED"}
+25-08-26.21:53:51.755 [main            ] INFO  MarketTradeControllerTest - 测试结果 req:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"796239794967","source":"s01","userId":"勒布朗詹姆斯"} res:{"code":"0000","data":{"deductionPrice":10.00,"orderId":"779441974228","tradeOrderStatus":0},"info":"成功"}
+25-08-26.21:53:51.776 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-26.21:53:51.790 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-26.21:55:20.145 [main            ] INFO  MarketTradeControllerTest - Starting MarketTradeControllerTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 150176 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-26.21:55:20.146 [main            ] INFO  MarketTradeControllerTest - The following 1 profile is active: "dev"
+25-08-26.21:55:21.230 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-26.21:55:21.235 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-26.21:55:21.293 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 36 ms. Found 0 Redis repository interfaces.
+25-08-26.21:55:21.674 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$fd21965] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:55:22.059 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:55:23.082 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-26.21:55:24.030 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.21:55:24.049 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.21:55:24.100 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.21:55:27.050 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-26.21:55:27.112 [main            ] INFO  MarketTradeControllerTest - Started MarketTradeControllerTest in 7.432 seconds (JVM running for 8.503)
+25-08-26.21:55:27.557 [main            ] INFO  MarketTradeController  - 营销交易锁单:凯里欧文 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"320484169641","source":"s01","teamId":"64850500","userId":"凯里欧文"}
+25-08-26.21:55:27.558 [main            ] INFO  TradeLockOrderService  - Trade-查询未支付营销订单:凯里欧文 outTradeNo:320484169641
+25-08-26.21:55:27.597 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+25-08-26.21:55:28.725 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+25-08-26.21:55:28.771 [main            ] INFO  TradeLockOrderService  - Trade-查询拼单进度:64850500
+25-08-26.21:55:28.780 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
+25-08-26.21:55:28.780 [main            ] INFO  SwitchNode             - 拼团商品查询试算服务-SwitchNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
+25-08-26.21:55:28.797 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:凯里欧文 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
+25-08-26.21:55:28.797 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
+25-08-26.21:55:28.797 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算 -满减，折扣人群标签 -:ALL_USERS
+25-08-26.21:55:28.797 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
+25-08-26.21:55:28.801 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:凯里欧文 属于活动标签范围:true; 是否可见、可参与：false,false
+25-08-26.21:55:28.802 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
+25-08-26.21:55:28.807 [main            ] INFO  TradeLockOrderService  - Trade-锁定营销优惠支付订单:凯里欧文 activityId:100123 goodsId:9890001
+25-08-26.21:55:28.808 [main            ] INFO  ActivityUsabilityRuleFilter - 交易规则过滤-活动的可用性校验 userId:凯里欧文 activityId:100123
+25-08-26.21:55:28.814 [main            ] INFO  UserTakeLimitRuleFilter - 交易规则过滤-用户参与次数校验凯里欧文 activityId:100123
+25-08-26.21:55:28.851 [main            ] INFO  MarketTradeController  - 交易锁单成功！:凯里欧文 marketPayOrderEntity:{"deductionPrice":10.00,"orderId":"549717076989","tradeOrderStatusEnumVO":"CREATED"}
+25-08-26.21:55:28.858 [main            ] INFO  MarketTradeControllerTest - 测试结果 req:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"320484169641","source":"s01","teamId":"64850500","userId":"凯里欧文"} res:{"code":"0000","data":{"deductionPrice":10.00,"orderId":"549717076989","tradeOrderStatus":0},"info":"成功"}
+25-08-26.21:55:28.883 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+25-08-26.21:55:28.899 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.

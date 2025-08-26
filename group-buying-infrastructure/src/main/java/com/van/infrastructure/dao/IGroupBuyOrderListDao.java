@@ -10,5 +10,7 @@ public interface IGroupBuyOrderListDao {
 
     GroupBuyOrderListPO queryUnpaidOrderByOutTradeNo(GroupBuyOrderListPO groupBuyOrderListReq);
 
+    Integer queryOrderCountByActivityId(GroupBuyOrderListPO groupBuyOrderListReq);
+
 
 }

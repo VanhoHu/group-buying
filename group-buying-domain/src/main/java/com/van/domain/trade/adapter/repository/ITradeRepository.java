@@ -1,6 +1,7 @@
 package com.van.domain.trade.adapter.repository;
 
 import com.van.domain.trade.model.aggregate.GroupBuyOrderAggregate;
+import com.van.domain.trade.model.entity.GroupBuyActivityEntity;
 import com.van.domain.trade.model.entity.MarketPayOrderEntity;
 import com.van.domain.trade.model.valobj.GroupBuyProgressVO;
 
@@ -12,5 +13,9 @@ public interface ITradeRepository {
     MarketPayOrderEntity lockMarketPayOrder(GroupBuyOrderAggregate groupBuyOrderAggregate);
 
     GroupBuyProgressVO queryGroupBuyProgress(String teamId);
+
+    GroupBuyActivityEntity queryGroupBuyActivityEntityByActivityId(Long activityId);
+
+    Integer queryOrderCountByActivityId(Long activityId, String userId);
 
 }

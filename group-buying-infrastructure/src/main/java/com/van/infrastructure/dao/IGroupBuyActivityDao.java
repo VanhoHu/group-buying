@@ -18,4 +18,6 @@ public interface IGroupBuyActivityDao {
 
     GroupBuyActivityPO queryValidActivityByActivityId(Long activityId);
 
+    GroupBuyActivityPO queryGroupBuyActivityByActivityId(Long activityId);
+
 }

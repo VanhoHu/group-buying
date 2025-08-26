@@ -1,127 +1,62 @@
-25-08-18.11:37:59.161 [main            ] INFO  IndexGroupBuyMarketServiceTest - Starting IndexGroupBuyMarketServiceTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 113828 (started by win in D:\MyProjects\group-buying\group-buying-app)
-25-08-18.11:37:59.164 [main            ] INFO  IndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
-25-08-18.11:38:00.574 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
-25-08-18.11:38:00.580 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-25-08-18.11:38:00.634 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 26 ms. Found 0 Redis repository interfaces.
-25-08-18.11:38:01.097 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$b350bfbd] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.11:38:01.592 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.11:38:01.939 [main            ] INFO  Version                - Redisson 3.26.0
-25-08-18.11:38:39.911 [main            ] INFO  IndexGroupBuyMarketServiceTest - Starting IndexGroupBuyMarketServiceTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 151152 (started by win in D:\MyProjects\group-buying\group-buying-app)
-25-08-18.11:38:39.913 [main            ] INFO  IndexGroupBuyMarketServiceTest - The following 1 profile is active: "dev"
-25-08-18.11:38:40.975 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
-25-08-18.11:38:40.981 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-25-08-18.11:38:41.041 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 37 ms. Found 0 Redis repository interfaces.
-25-08-18.11:38:41.422 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$1c40d09f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.11:38:41.820 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.11:38:42.833 [main            ] INFO  Version                - Redisson 3.26.0
-25-08-18.11:38:43.778 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
-25-08-18.11:38:43.797 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
-25-08-18.11:38:43.852 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.11:38:46.533 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
-25-08-18.11:38:46.597 [main            ] INFO  IndexGroupBuyMarketServiceTest - Started IndexGroupBuyMarketServiceTest in 7.164 seconds (JVM running for 8.346)
-25-08-18.11:38:47.176 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
-25-08-18.11:38:47.179 [main            ] INFO  SwitchNode             - 拼团商品查询试算服务-SwitchNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
-25-08-18.11:38:47.215 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Starting...
-25-08-18.11:38:48.463 [pool-2-thread-2 ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
-25-08-18.11:38:48.540 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:雪雪的捞 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
-25-08-18.11:38:48.540 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
-25-08-18.11:38:48.541 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算，折扣人群标签 -:ALL_USERS
-25-08-18.11:38:48.541 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
-25-08-18.11:38:48.545 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:雪雪的捞 属于活动标签范围:true; 是否可见、可参与：false,true
-25-08-18.11:38:48.545 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:雪雪的捞 requestParameter:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
-25-08-18.11:38:48.546 [main            ] INFO  IndexGroupBuyMarketServiceTest - 请求参数:{"channel":"c01","goodsId":"9890001","source":"s01","userId":"雪雪的捞"}
-25-08-18.11:38:48.554 [main            ] INFO  IndexGroupBuyMarketServiceTest - 返回结果:{"deductionPrice":90.00,"endTime":1733566780000,"goodsId":"9890001","goodsName":"《手写MyBatis：渐进式源码实践》","isEnable":true,"isVisible":true,"originalPrice":100.00,"startTime":1733566780000,"targetCount":1}
-25-08-18.11:38:48.575 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
-25-08-18.11:38:48.594 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
-25-08-18.20:37:43.425 [main            ] INFO  MarketTradeControllerTest - Starting MarketTradeControllerTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 157284 (started by win in D:\MyProjects\group-buying\group-buying-app)
-25-08-18.20:37:43.428 [main            ] INFO  MarketTradeControllerTest - The following 1 profile is active: "dev"
-25-08-18.20:37:44.957 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
-25-08-18.20:37:44.963 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-25-08-18.20:37:45.015 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 0 Redis repository interfaces.
-25-08-18.20:37:45.457 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$55116eb] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.20:37:46.033 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.20:37:46.455 [main            ] INFO  Version                - Redisson 3.26.0
-25-08-18.20:37:47.483 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
-25-08-18.20:37:47.503 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
-25-08-18.20:37:47.561 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.20:37:50.468 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
-25-08-18.20:37:50.562 [main            ] INFO  MarketTradeControllerTest - Started MarketTradeControllerTest in 7.935 seconds (JVM running for 9.812)
-25-08-18.20:37:51.162 [main            ] INFO  MarketTradeController  - 营销交易锁单:勒布朗詹姆斯 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"084274608833","source":"s01","userId":"勒布朗詹姆斯"}
-25-08-18.20:37:51.164 [main            ] INFO  TradeOrderService      - Trade-查询未支付营销订单:勒布朗詹姆斯 outTradeNo:084274608833
-25-08-18.20:37:51.202 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
-25-08-18.20:37:52.415 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
-25-08-18.20:37:52.470 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
-25-08-18.20:37:52.470 [main            ] INFO  SwitchNode             - 拼团商品查询试算服务-SwitchNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
-25-08-18.20:37:52.506 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:勒布朗詹姆斯 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
-25-08-18.20:37:52.507 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
-25-08-18.20:37:52.507 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算，折扣人群标签 -:ALL_USERS
-25-08-18.20:37:52.507 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
-25-08-18.20:37:52.510 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:勒布朗詹姆斯 属于活动标签范围:true; 是否可见、可参与：false,false
-25-08-18.20:37:52.510 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:勒布朗詹姆斯 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"勒布朗詹姆斯"}
-25-08-18.20:37:52.513 [main            ] INFO  TradeOrderService      - Trade-锁定营销优惠支付订单:勒布朗詹姆斯 activityId:100123 goodsId:9890001
-25-08-18.20:37:52.552 [main            ] INFO  MarketTradeController  - 交易锁单成功！:勒布朗詹姆斯 marketPayOrderEntity:{"deductionPrice":90.00,"orderId":"903101633476","tradeOrderStatusEnumVO":"CREATED"}
-25-08-18.20:37:52.561 [main            ] INFO  MarketTradeControllerTest - 测试结果 req:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"084274608833","source":"s01","userId":"勒布朗詹姆斯"} res:{"code":"0000","data":{"deductionPrice":90.00,"orderId":"903101633476","tradeOrderStatus":0},"info":"成功"}
-25-08-18.20:37:52.590 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
-25-08-18.20:37:52.625 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
-25-08-18.20:44:16.117 [main            ] INFO  MarketTradeControllerTest - Starting MarketTradeControllerTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 117804 (started by win in D:\MyProjects\group-buying\group-buying-app)
-25-08-18.20:44:16.120 [main            ] INFO  MarketTradeControllerTest - The following 1 profile is active: "dev"
-25-08-18.20:44:17.358 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
-25-08-18.20:44:17.360 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-25-08-18.20:44:17.422 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 31 ms. Found 0 Redis repository interfaces.
-25-08-18.20:44:17.857 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$fee6ef4c] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.20:44:18.310 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.20:44:19.436 [main            ] INFO  Version                - Redisson 3.26.0
-25-08-18.20:44:20.494 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
-25-08-18.20:44:20.514 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
-25-08-18.20:44:20.569 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.20:44:23.443 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
-25-08-18.20:44:23.518 [main            ] INFO  MarketTradeControllerTest - Started MarketTradeControllerTest in 7.951 seconds (JVM running for 9.339)
-25-08-18.20:44:23.998 [main            ] INFO  MarketTradeController  - 营销交易锁单:凯里欧文 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"489843558724","source":"s01","teamId":"17318010","userId":"凯里欧文"}
-25-08-18.20:44:23.999 [main            ] INFO  TradeOrderService      - Trade-查询未支付营销订单:凯里欧文 outTradeNo:489843558724
-25-08-18.20:44:24.028 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
-25-08-18.20:44:25.154 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
-25-08-18.20:44:25.214 [main            ] INFO  TradeOrderService      - Trade-查询拼单进度:17318010
-25-08-18.20:44:25.222 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
-25-08-18.20:44:25.222 [main            ] INFO  SwitchNode             - 拼团商品查询试算服务-SwitchNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
-25-08-18.20:44:25.241 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:凯里欧文 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
-25-08-18.20:44:25.241 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
-25-08-18.20:44:25.241 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算 -满减，折扣人群标签 -:ALL_USERS
-25-08-18.20:44:25.241 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
-25-08-18.20:44:25.244 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:凯里欧文 属于活动标签范围:true; 是否可见、可参与：true,true
-25-08-18.20:44:25.244 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
-25-08-18.20:44:25.250 [main            ] INFO  TradeOrderService      - Trade-锁定营销优惠支付订单:凯里欧文 activityId:100123 goodsId:9890001
-25-08-18.20:44:25.282 [main            ] INFO  MarketTradeController  - 交易锁单成功！:凯里欧文 marketPayOrderEntity:{"deductionPrice":90.00,"orderId":"098110753254","tradeOrderStatusEnumVO":"CREATED"}
-25-08-18.20:44:25.289 [main            ] INFO  MarketTradeControllerTest - 测试结果 req:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"489843558724","source":"s01","teamId":"17318010","userId":"凯里欧文"} res:{"code":"0000","data":{"deductionPrice":90.00,"orderId":"098110753254","tradeOrderStatus":0},"info":"成功"}
-25-08-18.20:44:25.312 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
-25-08-18.20:44:25.336 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
-25-08-18.20:56:18.288 [main            ] INFO  MarketTradeControllerTest - Starting MarketTradeControllerTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 155772 (started by win in D:\MyProjects\group-buying\group-buying-app)
-25-08-18.20:56:18.290 [main            ] INFO  MarketTradeControllerTest - The following 1 profile is active: "dev"
-25-08-18.20:56:19.687 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
-25-08-18.20:56:19.692 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-25-08-18.20:56:19.767 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 42 ms. Found 0 Redis repository interfaces.
-25-08-18.20:56:20.248 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$32f88987] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.20:56:20.937 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.20:56:22.066 [main            ] INFO  Version                - Redisson 3.26.0
-25-08-18.20:56:23.053 [redisson-netty-1-5] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
-25-08-18.20:56:23.072 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
-25-08-18.20:56:23.128 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
-25-08-18.20:56:26.277 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
-25-08-18.20:56:26.341 [main            ] INFO  MarketTradeControllerTest - Started MarketTradeControllerTest in 8.676 seconds (JVM running for 10.317)
-25-08-18.20:56:26.924 [main            ] INFO  MarketTradeController  - 营销交易锁单:凯里欧文 LockMarketPayOrderRequestDTO:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"638592665632","source":"s01","teamId":"17318010","userId":"凯里欧文"}
-25-08-18.20:56:26.927 [main            ] INFO  TradeOrderService      - Trade-查询未支付营销订单:凯里欧文 outTradeNo:638592665632
-25-08-18.20:56:26.972 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
-25-08-18.20:56:28.111 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
-25-08-18.20:56:28.161 [main            ] INFO  TradeOrderService      - Trade-查询拼单进度:17318010
-25-08-18.20:56:28.170 [main            ] INFO  RootNode               - 拼团商品查询试算服务-RootNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
-25-08-18.20:56:28.170 [main            ] INFO  SwitchNode             - 拼团商品查询试算服务-SwitchNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
-25-08-18.20:56:28.183 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:凯里欧文 异步线程加载数据「GroupBuyActivityDiscountVO、SkuVO」完成
-25-08-18.20:56:28.183 [main            ] INFO  MarketNode             - 拼团商品查询试算服务-MarketNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
-25-08-18.20:56:28.183 [main            ] INFO  MJCalculateService     - 优惠策略折扣计算 -满减，折扣人群标签 -:ALL_USERS
-25-08-18.20:56:28.183 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
-25-08-18.20:56:28.194 [main            ] INFO  TagNode                - 人群标签过滤节点-TagNode userId:凯里欧文 属于活动标签范围:true; 是否可见、可参与：true,true
-25-08-18.20:56:28.194 [main            ] INFO  EndNode                - 拼团商品查询试算服务-EndNode userId:凯里欧文 requestParameter:{"activityId":100123,"channel":"c01","goodsId":"9890001","source":"s01","userId":"凯里欧文"}
-25-08-18.20:56:28.200 [main            ] INFO  TradeOrderService      - Trade-锁定营销优惠支付订单:凯里欧文 activityId:100123 goodsId:9890001
-25-08-18.20:56:28.245 [main            ] INFO  MarketTradeController  - 交易锁单成功！:凯里欧文 marketPayOrderEntity:{"deductionPrice":90.00,"orderId":"097611224462","tradeOrderStatusEnumVO":"CREATED"}
-25-08-18.20:56:28.247 [main            ] INFO  MarketTradeControllerTest - 测试结果 req:{"activityId":100123,"channel":"c01","goodsId":"9890001","outTradeNo":"638592665632","source":"s01","teamId":"17318010","userId":"凯里欧文"} res:{"code":"0000","data":{"deductionPrice":90.00,"orderId":"097611224462","tradeOrderStatus":0},"info":"成功"}
-25-08-18.20:56:28.279 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
-25-08-18.20:56:28.304 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+25-08-26.19:39:05.456 [main            ] INFO  MultiLinkTest          - Starting MultiLinkTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 170932 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-26.19:39:05.458 [main            ] INFO  MultiLinkTest          - The following 1 profile is active: "dev"
+25-08-26.19:39:07.010 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-26.19:39:07.017 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-26.19:39:07.092 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 44 ms. Found 0 Redis repository interfaces.
+25-08-26.19:39:07.609 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$61a5a3c9] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.19:39:08.112 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.19:39:08.467 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-26.19:39:09.451 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.19:39:09.469 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.19:39:09.526 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.19:39:12.610 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-26.19:39:12.695 [main            ] INFO  MultiLinkTest          - Started MultiLinkTest in 8.047 seconds (JVM running for 10.267)
+25-08-26.19:39:12.988 [main            ] INFO  RuleLogic201           - link multiple RuleLogic201
+25-08-26.19:39:12.988 [main            ] INFO  RuleLogic202           - link multiple RuleLogic202
+25-08-26.19:39:13.250 [main            ] INFO  MultiLinkTest          - 测试结果:null
+25-08-26.19:39:41.541 [main            ] INFO  MultiLinkTest          - Starting MultiLinkTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 147988 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-26.19:39:41.543 [main            ] INFO  MultiLinkTest          - The following 1 profile is active: "dev"
+25-08-26.19:39:42.921 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-26.19:39:42.929 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-26.19:39:43.026 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 46 ms. Found 0 Redis repository interfaces.
+25-08-26.19:39:43.503 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$985bb67a] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.19:39:43.901 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.19:39:44.962 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-26.19:39:45.964 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.19:39:45.983 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.19:39:46.036 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.19:39:48.773 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-26.19:39:48.839 [main            ] INFO  MultiLinkTest          - Started MultiLinkTest in 7.885 seconds (JVM running for 9.03)
+25-08-26.19:39:49.133 [main            ] INFO  RuleLogic201           - link multiple RuleLogic201
+25-08-26.19:39:49.133 [main            ] INFO  RuleLogic202           - link multiple RuleLogic202
+25-08-26.19:39:49.311 [main            ] INFO  MultiLinkTest          - 测试结果:null
+25-08-26.19:40:49.832 [main            ] INFO  MultiLinkTest          - Starting MultiLinkTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 145200 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-26.19:40:49.834 [main            ] INFO  MultiLinkTest          - The following 1 profile is active: "dev"
+25-08-26.19:40:51.248 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-26.19:40:51.252 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-26.19:40:51.317 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 38 ms. Found 0 Redis repository interfaces.
+25-08-26.19:40:51.748 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$e24d3bf2] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.19:40:52.236 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.19:40:53.334 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-26.19:40:54.363 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.19:40:54.384 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.19:40:54.436 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.19:40:57.507 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-26.19:40:57.573 [main            ] INFO  MultiLinkTest          - Started MultiLinkTest in 8.407 seconds (JVM running for 9.854)
+25-08-26.19:40:57.880 [main            ] INFO  RuleLogic202           - link multiple RuleLogic202
+25-08-26.19:40:58.084 [main            ] INFO  MultiLinkTest          - 测试结果:null
+25-08-26.19:42:28.525 [main            ] INFO  MultiLinkTest          - Starting MultiLinkTest using Java 1.8.0_391 on DESKTOP-5556898 with PID 170160 (started by win in D:\MyProjects\group-buying\group-buying-app)
+25-08-26.19:42:28.525 [main            ] INFO  MultiLinkTest          - The following 1 profile is active: "dev"
+25-08-26.19:42:29.831 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-08-26.19:42:29.841 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-08-26.19:42:29.918 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 39 ms. Found 0 Redis repository interfaces.
+25-08-26.19:42:30.349 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisClientConfig' of type [com.van.config.RedisClientConfig$$EnhancerBySpringCGLIB$$e24d3bf2] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.19:42:30.844 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redis.sdk.config-com.van.config.RedisClientConfigProperties' of type [com.van.config.RedisClientConfigProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.19:42:31.971 [main            ] INFO  Version                - Redisson 3.26.0
+25-08-26.19:42:33.029 [redisson-netty-1-4] INFO  ConnectionsHolder      - 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.19:42:33.054 [redisson-netty-1-13] INFO  ConnectionsHolder      - 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+25-08-26.19:42:33.105 [main            ] INFO  PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redissonClient' of type [org.redisson.Redisson] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+25-08-26.19:42:36.065 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-08-26.19:42:36.129 [main            ] INFO  MultiLinkTest          - Started MultiLinkTest in 8.155 seconds (JVM running for 9.37)
+25-08-26.19:42:36.398 [main            ] INFO  RuleLogic202           - link multiple RuleLogic202
+25-08-26.19:42:36.591 [main            ] INFO  MultiLinkTest          - 测试结果:{"age":"hi 小傅哥！"}

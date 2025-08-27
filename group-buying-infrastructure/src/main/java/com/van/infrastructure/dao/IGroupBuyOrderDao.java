@@ -14,4 +14,11 @@ public interface IGroupBuyOrderDao {
 
     GroupBuyOrderPO queryGroupBuyProgress(String teamId);
 
+    GroupBuyOrderPO queryGroupBuyTeamByTeamId(String teamId);
+
+    int updateAddCompleteCount(String teamId);
+
+    int updateOrderStatus2COMPLETE(String teamId);
+
+
 }

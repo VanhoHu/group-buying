@@ -1,9 +1,10 @@
-package com.van.domain.trade.service;
+package com.van.domain.trade.service.lock;
 
 import com.van.domain.trade.adapter.repository.ITradeRepository;
 import com.van.domain.trade.model.aggregate.GroupBuyOrderAggregate;
 import com.van.domain.trade.model.entity.*;
 import com.van.domain.trade.model.valobj.GroupBuyProgressVO;
+import com.van.domain.trade.service.ITradeLockOrderService;
 import com.van.domain.trade.service.lock.factory.TradeRuleFilterFactory;
 import com.van.types.design.framework.link.multiple.chain.BusinessLinkedList;
 import lombok.extern.slf4j.Slf4j;

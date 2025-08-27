@@ -10,7 +10,7 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 public enum TradeOrderStatusEnumVO {
 
-    CREATED(0, "初始创建完成"),
+    CREATED(0, "初始创建完成(锁定)"),
     COMPLETE(1, "消费完成"),
     CLOSE(2, "超时关单"),
     ;

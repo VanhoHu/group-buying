@@ -17,6 +17,9 @@ public class MarketPayOrderEntity {
 
     private String orderId;
 
+    /** 拼单组队ID */
+    private String teamId;
+
     private BigDecimal deductionPrice;
 
     private TradeOrderStatusEnumVO tradeOrderStatusEnumVO;

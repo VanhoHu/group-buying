@@ -14,6 +14,7 @@ import com.van.infrastructure.dao.po.GroupBuyActivityPO;
 import com.van.infrastructure.dao.po.GroupBuyOrderListPO;
 import com.van.infrastructure.dao.po.GroupBuyOrderPO;
 import com.van.infrastructure.dao.po.NotifyTaskPO;
+import com.van.infrastructure.dcc.DCCService;
 import com.van.types.common.Constants;
 import com.van.types.enums.ActivityStatusEnumVO;
 import com.van.types.enums.GroupBuyOrderEnumVO;
@@ -28,6 +29,8 @@ import org.springframework.stereotype.Repository;
 import org.springframework.transaction.annotation.Transactional;
 
 import javax.annotation.Resource;
+import java.util.Calendar;
+import java.util.Date;
 import java.util.HashMap;
 import java.util.List;
 
@@ -43,6 +46,8 @@ public class TradeRepository implements ITradeRepository {
     private IGroupBuyActivityDao groupBuyActivityDao;
     @Resource
     private INotifyDao notifyDao;
+    @Resource
+    private DCCService dccService;
 
 
     @Override
@@ -78,6 +83,12 @@ public class TradeRepository implements ITradeRepository {
             // 使用 RandomStringUtils.randomNumeric 替代公司里使用的雪花算法UUID
             teamId = RandomStringUtils.randomNumeric(8);
 
+            // 日期处理
+            Date currentDate = new Date();
+            Calendar calendar = Calendar.getInstance();
+            calendar.setTime(currentDate);
+            calendar.add(Calendar.MINUTE, payActivityEntity.getValidTime());
+
             // 构建拼团订单
             GroupBuyOrderPO groupBuyOrder = GroupBuyOrderPO.builder()
                     .teamId(teamId)
@@ -91,6 +102,8 @@ public class TradeRepository implements ITradeRepository {
                     .targetCount(payActivityEntity.getTargetCount())
                     .completeCount(0)
                     .lockCount(1)
+                    .validStartTime(currentDate)
+                    .validEndTime(calendar.getTime())
                     .build();
 
             // 写入记录
@@ -186,6 +199,8 @@ public class TradeRepository implements ITradeRepository {
                 .completeCount(groupBuyOrderRes.getCompleteCount())
                 .lockCount(groupBuyOrderRes.getLockCount())
                 .status(GroupBuyOrderEnumVO.valueOf(groupBuyOrderRes.getStatus()))
+                .validStartTime(groupBuyOrderRes.getValidStartTime())
+                .validEndTime(groupBuyOrderRes.getValidEndTime())
                 .build();
     }
 
@@ -201,6 +216,8 @@ public class TradeRepository implements ITradeRepository {
         GroupBuyOrderListPO groupBuyOrderListReq = new GroupBuyOrderListPO();
         groupBuyOrderListReq.setUserId(userEntity.getUserId());
         groupBuyOrderListReq.setOutTradeNo(tradePaySuccessEntity.getOutTradeNo());
+        groupBuyOrderListReq.setOutTradeTime(tradePaySuccessEntity.getOutTradeTime());
+
         int updateOrderListStatusCount = groupBuyOrderListDao.updateOrderStatus2COMPLETE(groupBuyOrderListReq);
         if (1 != updateOrderListStatusCount) {
             throw new AppException(ResponseCode.UPDATE_ZERO);
@@ -236,5 +253,12 @@ public class TradeRepository implements ITradeRepository {
 
             notifyDao.insert(notifyTask);
         }
+    }
+
+    @Override
+    public boolean isSCBlackIntercept(String source, String channel) {
+        boolean result = dccService.isSCBlackIntercept(source, channel);
+        System.out.println("---============ 是否黑名单拦截 ：" + result);
+        return result;
     }
 }

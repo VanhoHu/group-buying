@@ -1,7 +1,11 @@
 package com.van.infrastructure.dcc;
 
 import com.van.types.annotations.DCCValue;
+import com.van.types.common.Constants;
 import org.springframework.stereotype.Service;
+
+import java.util.Arrays;
+import java.util.List;
 
 /**
  * 动态配置服务：提供基于 Redis 动态配置的开关控制和流量切分功能
@@ -20,6 +24,9 @@ public class DCCService {
     @DCCValue("cutRange:100")
     private String cutRange;
 
+    @DCCValue("scBlacklist:s02c02")
+    private String scBlacklist;
+
     // 判断是否开启降级逻辑
     public boolean isDowngradeSwitch() {
         return "1".equals(downgradeSwitch);
@@ -37,5 +44,14 @@ public class DCCService {
         }
         return false;
     }
+
+    /**
+     * 判断黑名单拦截渠道，true 拦截、false 放行
+     */
+    public boolean isSCBlackIntercept(String source, String channel) {
+        List<String> list = Arrays.asList(scBlacklist.split(Constants.SPLIT));
+        return list.contains(source + channel);
+    }
+
 
 }
